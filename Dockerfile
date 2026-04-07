@@ -1,4 +1,4 @@
-FROM eclipse-temurin:21-jre-alpine
+FROM amazoncorretto:21-alpine
 WORKDIR /app
 COPY target/authorization-service-0.0.1-SNAPSHOT.jar app.jar
 EXPOSE 8080
